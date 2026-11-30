@@ -918,3 +918,7 @@
 {"digest_date": "2026-11-29", "item_index": 2, "title_ko": "이미지 모델 대신 코드로 그리는 AI 일러스트가 더 유용한 이유", "tag": "이미지·영상 생성", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"}
 {"digest_date": "2026-11-29", "item_index": 3, "title_ko": "커뮤니티 지혜 307: 낮은 직급 채용, 엔지니어의 프로덕트 센스, 에이전트 트레이스 학습", "tag": "AI 제품기획·PM", "source": "Lenny's Newsletter", "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for"}
 {"digest_date": "2026-11-29", "item_index": 4, "title_ko": "삼성, 이미 찍은 사진의 촬영 각도를 바꾸는 기능 테스트 중", "tag": "이미지·영상 생성", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"}
+{"digest_date": "2026-11-30", "item_index": 1, "title_ko": "출력 변경 없이 AI 텍스트 생성을 최대 7.5배 빠르게 하는 연구", "tag": "추론 모델·학습", "source": "Hacker News AI", "link": "https://arxiv.org/abs/2611.33896"}
+{"digest_date": "2026-11-30", "item_index": 2, "title_ko": "MCP로 에이전트에게 보안 개발 관행을 가르치는 오픈소스 시도", "tag": "에이전트", "source": "Show HN", "link": "https://zeroquarry.com/research/skills-over-mcp/"}
+{"digest_date": "2026-11-30", "item_index": 3, "title_ko": "코딩 문제가 해결된 뒤 우리는 무엇을 해야 하나: Simon Willison의 Lenny's Podcast 출연", "tag": "AI 제품기획·PM", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"}
+{"digest_date": "2026-11-30", "item_index": 4, "title_ko": "InkFolio: iPad·iPhone용 AI 필기 노트 앱", "tag": "AI 1인 사업·인디해커", "source": "Hacker News AI", "link": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573"}
