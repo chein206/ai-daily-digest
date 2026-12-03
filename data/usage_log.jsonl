@@ -57,3 +57,4 @@
 {"ts": "2026-11-30T08:28:38", "job": "trending", "model": "claude-haiku-5-5", "effort": "low", "input_tokens": 5746, "output_tokens": 876, "cache_read_input_tokens": 0, "stop_reason": "end_turn", "compare": false}
 {"ts": "2026-12-01T11:15:46", "job": "digest", "model": "claude-haiku-5-5", "effort": "low", "input_tokens": 17236, "output_tokens": 4532, "cache_read_input_tokens": 0, "stop_reason": "end_turn", "compare": false}
 {"ts": "2026-12-02T17:52:46", "job": "digest", "model": "claude-haiku-5-5", "effort": "low", "input_tokens": 16958, "output_tokens": 4186, "cache_read_input_tokens": 0, "stop_reason": "end_turn", "compare": false}
+{"ts": "2026-12-03T21:51:47", "job": "digest", "model": "claude-haiku-5-5", "effort": "low", "input_tokens": 17324, "output_tokens": 5305, "cache_read_input_tokens": 0, "stop_reason": "end_turn", "compare": false}
