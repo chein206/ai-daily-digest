@@ -958,3 +958,8 @@
 {"digest_date": "2026-12-06", "item_index": 4, "title_ko": "Datasette Lite: 브라우저 안에서 도는 Datasette", "tag": "구현기·튜토리얼", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"}
 {"digest_date": "2026-12-06", "item_index": 5, "title_ko": "캘리포니아 공무원에게 ChatGPT Enterprise 할인 제공", "tag": "시장·산업 동향", "source": "OpenAI", "link": "https://openai.com/index/expanding-ai-access-california-government"}
 {"digest_date": "2026-12-06", "item_index": 6, "title_ko": "Ash: 엣지 기기를 위해 만든 피지컬 AI 모델", "tag": "오픈소스 모델 생태계", "source": "Hugging Face", "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"}
+{"digest_date": "2026-12-07", "item_index": 1, "title_ko": "애플, AI 에이전트용 앱스토어 구축 검토", "tag": "에이전트", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"}
+{"digest_date": "2026-12-07", "item_index": 2, "title_ko": "가장 빠르게 성장하는 직군, 현장 배치 엔지니어(FDE)가 주목받는 이유", "tag": "AI 제품기획·PM", "source": "Lenny's Newsletter", "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"}
+{"digest_date": "2026-12-07", "item_index": 3, "title_ko": "AI 시스템 엔지니어링이 필요한 이유", "tag": "에이전트", "source": "Latent Space", "link": "https://latent.space/p/aisys/"}
+{"digest_date": "2026-12-07", "item_index": 4, "title_ko": "유튜브, AI 생성 음악 수익화 중단 및 얼굴·목소리 유사도 탐지 도입", "tag": "시장·산업 동향", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"}
+{"digest_date": "2026-12-07", "item_index": 5, "title_ko": "NeurIPS 2026 프리뷰: alphaXiv가 뽑은 2026년 상위 논문 100선", "tag": "추론 모델·학습", "source": "Latent Space", "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"}
