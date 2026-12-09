@@ -969,3 +969,9 @@
 {"digest_date": "2026-12-08", "item_index": 4, "title_ko": "추론 기능과 OpenAI 엔드포인트를 갖춘 LLM CLI 도구, Datasette 연동까지", "tag": "구현기·튜토리얼", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/7/llm/"}
 {"digest_date": "2026-12-08", "item_index": 5, "title_ko": "LLM이 만든 UI의 티(tell)와 이를 피하는 법", "tag": "AI 제품기획·PM", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"}
 {"digest_date": "2026-12-08", "item_index": 6, "title_ko": "datasette-llm 0.3a0: 모델 기본값과 허용·차단 목록을 웹에서 관리", "tag": "비용·라우팅·멀티모달", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"}
+{"digest_date": "2026-12-09", "item_index": 1, "title_ko": "Cursor 첫 PM이 말하는 선제적 AI 에이전트 설계법", "tag": "AI 제품기획·PM", "source": "Product Compass", "link": "https://www.productcompass.pm/p/proactive-ai-agents"}
+{"digest_date": "2026-12-09", "item_index": 2, "title_ko": "Earshot: 브라우저에서 기기 안으로만 도는 음성 인식", "tag": "음성·온디바이스", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/8/earshot/"}
+{"digest_date": "2026-12-09", "item_index": 3, "title_ko": "에이전틱 커머스의 현재: 에이전트가 처음 사는 것은 API 호출", "tag": "시장·산업 동향", "source": "Latent Space", "link": "https://latent.space/p/apify/"}
+{"digest_date": "2026-12-09", "item_index": 4, "title_ko": "Canva의 AI 에이전트 Cora, 플랫폼 전체에서 디자인 수행", "tag": "에이전트", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"}
+{"digest_date": "2026-12-09", "item_index": 5, "title_ko": "Google Nano Banana 3, 나만의 커스텀 스타일 적용 가능", "tag": "이미지·영상 생성", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"}
+{"digest_date": "2026-12-09", "item_index": 6, "title_ko": "OpenAI, Codex로 치명적 취약점 대응을 조율하다", "tag": "AI 코딩·바이브코딩", "source": "OpenAI", "link": "https://openai.com/index/vulnerability-response-with-ai"}
