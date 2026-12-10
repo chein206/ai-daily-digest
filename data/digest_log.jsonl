@@ -975,3 +975,9 @@
 {"digest_date": "2026-12-09", "item_index": 4, "title_ko": "Canva의 AI 에이전트 Cora, 플랫폼 전체에서 디자인 수행", "tag": "에이전트", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"}
 {"digest_date": "2026-12-09", "item_index": 5, "title_ko": "Google Nano Banana 3, 나만의 커스텀 스타일 적용 가능", "tag": "이미지·영상 생성", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"}
 {"digest_date": "2026-12-09", "item_index": 6, "title_ko": "OpenAI, Codex로 치명적 취약점 대응을 조율하다", "tag": "AI 코딩·바이브코딩", "source": "OpenAI", "link": "https://openai.com/index/vulnerability-response-with-ai"}
+{"digest_date": "2026-12-10", "item_index": 1, "title_ko": "에이전트의 메모리가 정답을 찾아낼 수 있을까? recall-eval 소개", "tag": "Eval / 품질 측정", "source": "Hugging Face", "link": "https://huggingface.co/blog/recall-eval"}
+{"digest_date": "2026-12-10", "item_index": 2, "title_ko": "Metaview는 어떻게 전사 AI 도입률 90%를 달성했나", "tag": "AI 제품기획·PM", "source": "Lenny's Newsletter", "link": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"}
+{"digest_date": "2026-12-10", "item_index": 3, "title_ko": "Google, 업무용 Gemini 에이전트 전 세계 출시와 전문 '미니' 에이전트 발표", "tag": "에이전트", "source": "The Verge AI", "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"}
+{"digest_date": "2026-12-10", "item_index": 4, "title_ko": "SPECTER3: 과학 논문 검색과 특허 검색을 위한 임베딩 모델", "tag": "RAG / 검색", "source": "Hugging Face", "link": "https://huggingface.co/blog/allenai/specter3"}
+{"digest_date": "2026-12-10", "item_index": 5, "title_ko": "FolioWiki: Git 기반 LLM 위키와 에이전트용 MCP 제공", "tag": "에이전트", "source": "Show HN", "link": "https://github.com/evergreen-it-dev/folio"}
+{"digest_date": "2026-12-10", "item_index": 6, "title_ko": "Claude를 시니어 프로덕트 디자이너로 만드는 '디자인 인터뷰' 스킬", "tag": "Claude/Anthropic 생태계", "source": "Show HN", "link": "https://github.com/Zazai840/design-interview"}
