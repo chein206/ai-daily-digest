@@ -1029,3 +1029,9 @@
 {"digest_date": "2026-12-18", "item_index": 4, "title_ko": "PerfectTed가 ChatGPT, Codex, OpenAI API로 전 팀의 생산성을 끌어올린 방법", "tag": "시장·산업 동향", "source": "OpenAI", "link": "https://openai.com/business/customer-stories/perfectted"}
 {"digest_date": "2026-12-18", "item_index": 5, "title_ko": "Claude 데스크톱 앱의 퀵 라이트 베타: 다른 앱에 직접 받아쓰기", "tag": "Claude/Anthropic 생태계", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"}
 {"digest_date": "2026-12-18", "item_index": 6, "title_ko": "2026년 AI 소프트웨어 개발 트렌드 5가지", "tag": "AI 코딩·바이브코딩", "source": "Latent Space", "link": "https://latent.space/p/top-5-ai-dev-trends-2026/"}
+{"digest_date": "2026-12-19", "item_index": 1, "title_ko": "Anthropic, AI가 만든 가설 검증에 최대 1억 달러 지원: 'Claude Conjectures'", "tag": "Claude/Anthropic 생태계", "source": "Latent Space", "link": "https://latent.space/p/ainews-claude-conjectures/"}
+{"digest_date": "2026-12-19", "item_index": 2, "title_ko": "GPT-Live-1.2, 풀-듀플렉스 비디오 음성 대화 지원", "tag": "음성·온디바이스", "source": "OpenAI", "link": "https://openai.com/index/introducing-gpt-live-1-2"}
+{"digest_date": "2026-12-19", "item_index": 3, "title_ko": "에이전트가 실험을 설계할 때 사람의 감독은 얼마나 작동하나", "tag": "에이전트", "source": "OpenAI", "link": "https://openai.com/index/human-oversight-of-ai-research"}
+{"digest_date": "2026-12-19", "item_index": 4, "title_ko": "Qodo, GPT-5.6으로 코드 리뷰 속도 1.5배·토큰 50% 절감", "tag": "AI 코딩·바이브코딩", "source": "OpenAI", "link": "https://openai.com/business/customer-stories/qodo"}
+{"digest_date": "2026-12-19", "item_index": 5, "title_ko": "Contextlift: LLM 호출 없이 에이전트의 SQL 함정을 진단하는 평가 도구", "tag": "Eval / 품질 측정", "source": "Show HN", "link": "https://github.com/moutasemalakkad/context-lift"}
+{"digest_date": "2026-12-19", "item_index": 6, "title_ko": "ChatGPT에 인텔리전트 UI를 구현한 방법", "tag": "AI 제품기획·PM", "source": "OpenAI", "link": "https://openai.com/index/how-we-built-intelligent-ui"}
