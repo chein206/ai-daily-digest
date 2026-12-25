@@ -1064,3 +1064,9 @@
 {"digest_date": "2026-12-24", "item_index": 4, "title_ko": "Claude Code 팀 Boris Cherny: 1년 넘게 손으로 코드를 쓰지 않았다", "tag": "AI 코딩·바이브코딩", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/"}
 {"digest_date": "2026-12-24", "item_index": 5, "title_ko": "OpenAI, 아티스트가 AI로 편집 가능한 애니메이션을 만드는 방식 미리보기", "tag": "이미지·영상 생성", "source": "OpenAI", "link": "https://openai.com/index/animating-worlds"}
 {"digest_date": "2026-12-24", "item_index": 6, "title_ko": "Suno의 Jack Brody: AI가 여는 새 아티스트 붐과 리텐션 플라이휠 설계", "tag": "AI 제품기획·PM", "source": "Lenny's Newsletter", "link": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"}
+{"digest_date": "2026-12-25", "item_index": 1, "title_ko": "사람의 코드 리뷰는 죽는가: Greptile CEO 대니얼 굽타", "tag": "AI 코딩·바이브코딩", "source": "Latent Space", "link": "https://latent.space/p/greptile/"}
+{"digest_date": "2026-12-25", "item_index": 2, "title_ko": "Rabbit R1, OS3 업데이트로 '재탄생' 시도", "tag": "에이전트", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"}
+{"digest_date": "2026-12-25", "item_index": 3, "title_ko": "99달러 폰, 바이브 코딩으로 OS 대부분을 만든다", "tag": "AI 코딩·바이브코딩", "source": "The Verge AI", "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"}
+{"digest_date": "2026-12-25", "item_index": 4, "title_ko": "PatchProof: 회귀 테스트를 검증하는 오픈소스 도구", "tag": "Eval / 품질 측정", "source": "Show HN", "link": "https://github.com/JayadityaVetsa/PatchProof"}
+{"digest_date": "2026-12-25", "item_index": 5, "title_ko": "Friend AI 펜던트, 월 999달러로 가격 인상", "tag": "AI 제품기획·PM", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"}
+{"digest_date": "2026-12-25", "item_index": 6, "title_ko": "Opus 5.6으로 음악 믹서를 브라우저 아케이드 컨트롤러로 바꾼 사례", "tag": "구현기·튜토리얼", "source": "Show HN", "link": "https://faderportarcade.com"}
