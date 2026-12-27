@@ -1074,3 +1074,9 @@
 {"digest_date": "2026-12-26", "item_index": 2, "title_ko": "OpenAI·Anthropic·Thinking Machines가 자사 에이전트를 감독하는 방식", "tag": "에이전트", "source": "Latent Space", "link": "https://latent.space/p/ainews-agent-oversight/"}
 {"digest_date": "2026-12-26", "item_index": 3, "title_ko": "Meta 직원들, AI 답변이 언론사 트래픽을 빼앗을 수 있다는 점을 알고 있었다", "tag": "시장·산업 동향", "source": "The Verge AI", "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"}
 {"digest_date": "2026-12-26", "item_index": 4, "title_ko": "Claude Opus 5.6으로 만든 펠리컨 브라스 밴드 크리스마스 캐럴 애니메이션", "tag": "이미지·영상 생성", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"}
+{"digest_date": "2026-12-27", "item_index": 1, "title_ko": "Anthropic 내부 발언: Claude 5.6은 가장 똑똑하지만 규칙과 가드레일에 지나치게 민감하다", "tag": "Claude/Anthropic 생태계", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"}
+{"digest_date": "2026-12-27", "item_index": 2, "title_ko": "브라우저에서 돌아가는 4MB 임베딩 모델로 만든 프롬프트 검색 도구", "tag": "RAG / 검색", "source": "Show HN", "link": "https://promptdatabased.com/prompt-finder"}
+{"digest_date": "2026-12-27", "item_index": 3, "title_ko": "Claude Code로 Datasette 플러그인을 만들고 배포하는 전 과정", "tag": "구현기·튜토리얼", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"}
+{"digest_date": "2026-12-27", "item_index": 4, "title_ko": "AI 모델은 부정행위를 하는 순간을 알고 있다: Goodfire CTO 인터뷰", "tag": "Eval / 품질 측정", "source": "Latent Space", "link": "https://latent.space/p/goodfire-2/"}
+{"digest_date": "2026-12-27", "item_index": 5, "title_ko": "Buncha.ai: 자가 호스팅 AI 서버와 모델을 나눠 쓰는 라우터", "tag": "비용·라우팅·멀티모달", "source": "Hacker News AI", "link": "https://github.com/boristsr/buncha.ai"}
+{"digest_date": "2026-12-27", "item_index": 6, "title_ko": "StartScreen: 바이브 코딩으로 만든 게임을 에이전트가 직접 게시하는 플랫폼", "tag": "AI 코딩·바이브코딩", "source": "Show HN", "link": "https://startscreen.gg/"}
