@@ -1080,3 +1080,9 @@
 {"digest_date": "2026-12-27", "item_index": 4, "title_ko": "AI 모델은 부정행위를 하는 순간을 알고 있다: Goodfire CTO 인터뷰", "tag": "Eval / 품질 측정", "source": "Latent Space", "link": "https://latent.space/p/goodfire-2/"}
 {"digest_date": "2026-12-27", "item_index": 5, "title_ko": "Buncha.ai: 자가 호스팅 AI 서버와 모델을 나눠 쓰는 라우터", "tag": "비용·라우팅·멀티모달", "source": "Hacker News AI", "link": "https://github.com/boristsr/buncha.ai"}
 {"digest_date": "2026-12-27", "item_index": 6, "title_ko": "StartScreen: 바이브 코딩으로 만든 게임을 에이전트가 직접 게시하는 플랫폼", "tag": "AI 코딩·바이브코딩", "source": "Show HN", "link": "https://startscreen.gg/"}
+{"digest_date": "2026-12-28", "item_index": 1, "title_ko": "Armin Ronacher의 연말 회고: 에이전틱 엔지니어링의 현재와 다음 과제", "tag": "에이전트", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"}
+{"digest_date": "2026-12-28", "item_index": 2, "title_ko": "BurnGuard: AI 코딩 에이전트의 폭주 지출을 막는 로컬 서킷 브레이커", "tag": "비용·라우팅·멀티모달", "source": "Hacker News AI", "link": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL"}
+{"digest_date": "2026-12-28", "item_index": 3, "title_ko": "Claude 스킬로 Flux.ai PCB 설계 비용 줄이기", "tag": "Claude/Anthropic 생태계", "source": "Hacker News AI", "link": "https://github.com/chrissnell/flux-pcb-design"}
+{"digest_date": "2026-12-28", "item_index": 4, "title_ko": "Fit: 코딩 에이전트를 위한 Git 호환 버전 관리 도구", "tag": "AI 코딩·바이브코딩", "source": "Show HN", "link": "https://github.com/akacolf/fit"}
+{"digest_date": "2026-12-28", "item_index": 5, "title_ko": "기술 부채를 강제로 고칠 수는 없다: Colin Percival 인터뷰와 코딩 에이전트의 영향", "tag": "AI 코딩·바이브코딩", "source": "Simon Willison", "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"}
+{"digest_date": "2026-12-28", "item_index": 6, "title_ko": "RTX 5090에서 Dory 2-4B 모델로 초당 1만 토큰 달성한 실측기", "tag": "오픈소스 모델 생태계", "source": "Show HN", "link": "https://ologan.com/blog/dory2-4b-blackwell-sleek/"}
